@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="조성현의 개인 포트폴리오 웹사이트 - 프론트엔드 개발자">
+    <meta name="keywords" content="포트폴리오, 프론트엔드, 개발자, 조성현">
+    <meta name="author" content="조성현">
+    <meta property="og:title" content="조성현 - 포트폴리오">
+    <meta property="og:description" content="안녕하세요 조성현입니다">
+    <meta property="og:type" content="website">
+    <title>조성현 - 포트폴리오</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">조성현</a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">사용언어/프레임워크</a></li>
+                <li><a href="#learning-goals" class="nav-link">학습목표</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#game" class="nav-link">게임</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="다크모드 토글">
+                    <span class="theme-icon">🌙</span>
+                </button>
+                <button class="nav-toggle" id="navToggle" aria-label="메뉴 토글">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="section home-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title fade-in-up">안녕하세요 조성현입니다</h1>
+                <p class="hero-subtitle fade-in-up delay-1">프론트엔드 개발자</p>
+                <p class="hero-description fade-in-up delay-2">
+                    사용자 경험을 중시하는 개발자로, 깔끔하고 현대적인 웹 인터페이스를 만듭니다.
+                </p>
+                <div class="hero-buttons fade-in-up delay-3">
+                    <a href="#projects" class="btn btn-primary">프로젝트 보러가기</a>
+                    <a href="tel:010-4981-1040" class="btn btn-secondary">연락하기</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <h2 class="section-title reveal">About Me</h2>
+            <div class="about-content">
+                <div class="about-text reveal">
+                    <h3>한국성서대학교 AI융합학부 조성현</h3>
+                    <p>
+                        안녕하세요. 저는 한국성서대학교 AI융합학부에서 공부하고 있는 조성현입니다.
+                        프론트엔드 개발에 관심이 많으며, 사용자에게 최고의 경험을 제공하는 웹 애플리케이션을
+                        만드는 것을 목표로 하고 있습니다.
+                    </p>
+                    <p>
+                        끊임없이 학습하고 성장하며, 새로운 기술을 습득하고 실전에 적용하는 것을 즐깁니다.
+                        팀 프로젝트에서도 적극적으로 참여하며 협업의 중요성을 잘 알고 있습니다.
+                    </p>
+                </div>
+                
+                <div class="timeline reveal">
+                    <h3>경력 요약</h3>
+                    <div class="timeline-item">
+                        <div class="timeline-year">2024</div>
+                        <div class="timeline-content">
+                            <h4>한국성서대학교 AI융합학부</h4>
+                            <p>1학년 재학 중</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="strengths reveal">
+                    <h3>강점</h3>
+                    <div class="strength-grid">
+                        <div class="strength-card">
+                            <div class="strength-icon">🧘</div>
+                            <h4>차분함</h4>
+                            <p>어려운 상황에서도 침착하게 문제를 해결합니다</p>
+                        </div>
+                        <div class="strength-card">
+                            <div class="strength-icon">💪</div>
+                            <h4>끈기</h4>
+                            <p>목표를 향해 꾸준히 노력하며 포기하지 않습니다</p>
+                        </div>
+                        <div class="strength-card">
+                            <div class="strength-icon">✨</div>
+                            <h4>독창성</h4>
+                            <p>새로운 아이디어와 창의적인 해결책을 제시합니다</p>
+                        </div>
+                        <div class="strength-card">
+                            <div class="strength-icon">🤝</div>
+                            <h4>협업</h4>
+                            <p>팀원들과의 원활한 소통과 협력을 중시합니다</p>
+                        </div>
+                        <div class="strength-card">
+                            <div class="strength-icon">📚</div>
+                            <h4>학습능력</h4>
+                            <p>새로운 기술을 빠르게 습득하고 적용합니다</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <h2 class="section-title reveal">Projects</h2>
+            <div class="projects-empty reveal">
+                <p>아직 진행된 프로젝트가 없습니다</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <h2 class="section-title reveal">사용언어/프레임워크</h2>
+            <div class="skills-container">
+                <div class="skill-category reveal">
+                    <h3>Frontend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-icon">🌐</span>
+                            <span>HTML5</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-icon">🎨</span>
+                            <span>CSS3</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-icon">⚡</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-icon">⚛️</span>
+                            <span>React</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category reveal">
+                    <h3>Backend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-icon">🟢</span>
+                            <span>Node.js</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-icon">🗄️</span>
+                            <span>MongoDB</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-icon">🔥</span>
+                            <span>Firebase</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category reveal">
+                    <h3>Tools</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-icon">📦</span>
+                            <span>Git</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-icon">💻</span>
+                            <span>VS Code</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-icon">🎯</span>
+                            <span>Figma</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Goals Section -->
+    <section id="learning-goals" class="section learning-goals-section">
+        <div class="container">
+            <h2 class="section-title reveal">학습목표</h2>
+            <div class="learning-goals-content reveal">
+                <div class="goal-card">
+                    <div class="goal-icon">🎯</div>
+                    <p>한국성서대학교에서 배우고 있는 C언어와 Python을 이용해 새로운 앱을 만드는 것이 목표</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title reveal">Contact</h2>
+            <div class="contact-content">
+                <div class="contact-info reveal">
+                    <h3>연락주세요</h3>
+                    <p>프로젝트 제안이나 협업에 관심이 있으시다면 언제든지 연락주세요.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <a href="mailto:jsh1234505@bible.ac.kr">jsh1234505@bible.ac.kr</a>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📱</span>
+                            <a href="tel:010-4981-1040">010-4981-1040</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mini Game Section -->
+    <section id="game" class="section game-section">
+        <div class="container">
+            <h2 class="section-title reveal">미니게임</h2>
+            <div class="game-container reveal">
+                <div class="game-info">
+                    <h3>숫자 맞추기 게임</h3>
+                    <p>1부터 100 사이의 숫자를 맞춰보세요!</p>
+                </div>
+                <div class="game-box">
+                    <div class="game-display" id="gameDisplay">
+                        <p id="gameMessage">게임을 시작하세요!</p>
+                        <p id="gameAttempts">시도 횟수: 0</p>
+                    </div>
+                    <div class="game-input-area">
+                        <input type="number" id="guessInput" min="1" max="100" placeholder="1-100 사이 숫자 입력">
+                        <button id="guessButton" class="btn btn-primary">확인</button>
+                        <button id="resetButton" class="btn btn-secondary">다시 시작</button>
+                    </div>
+                    <div class="game-history" id="gameHistory"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 조성현. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
